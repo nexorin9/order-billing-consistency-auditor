@@ -1,0 +1,32 @@
+{
+  "matching": {
+    "time_window_days": 7,
+    "fuzzy_similarity_threshold": 0.7,
+    "enable_fuzzy_match": true
+  },
+  "rules": {
+    "quantity_tolerance": 0.05,
+    "max_gap_days": 30,
+    "discharge_gap_days": 7,
+    "enabled_rules": [
+      "OrderWithoutChargeRule",
+      "ChargeWithoutOrderRule",
+      "QuantityMismatchRule",
+      "CodeMismatchRule",
+      "ChargeBeforeOrderRule",
+      "LargeTimeGapRule",
+      "RetroactiveChargeRule"
+    ]
+  },
+  "output": {
+    "format": "json",
+    "output_dir": "./output"
+  },
+  "logging": {
+    "level": "INFO"
+  },
+  "cache": {
+    "enabled": true,
+    "cache_dir": "./cache"
+  }
+}

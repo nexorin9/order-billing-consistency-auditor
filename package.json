@@ -1,0 +1,43 @@
+{
+  "name": "order-billing-consistency-auditor",
+  "version": "1.0.0",
+  "description": "医嘱计费一致性审计器 - 自动比对HIS医嘱数据与医保计费明细，检测计费异常",
+  "main": "dist/cli/index.js",
+  "bin": {
+    "billing-audit": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "healthcare",
+    "hospital",
+    "medical",
+    "billing",
+    "audit",
+    "his"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/jest": "^29.5.11",
+    "typescript": "^5.3.3",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.54.0"
+  }
+}

@@ -1,0 +1,55 @@
+# Environment
+.env
+.venv/
+.venv/
+venv/
+
+# Dependencies
+node_modules/
+
+# Data
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build
+dist/
+build/
+*.egg-info/
+*.whl
+
+# Coverage
+coverage/
+
+# Next.js
+.next/
+.nuxt/
+
+# Target (Rust)
+target/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Score (round metadata)
+score.json
